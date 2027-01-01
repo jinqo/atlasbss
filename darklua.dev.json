@@ -1,0 +1,9 @@
+{
+  "process": [
+    {
+      "rule": "convert_require",
+      "current_source_dir": "src",
+      "require_mode": "path"
+    }
+  ]
+}
